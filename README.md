@@ -82,10 +82,17 @@ Potential data breach loss: $50,000
 
 ## Quick Summary Table:
 ### Term -------------------------	Simple Meaning
+
 Security -------------------------- Control	A way to protect data/systems
+
 Control --------------------------- Objective	Goal of a specific control
+
 Countermeasure ---------------------A step to stop/reduce a specific threat
+
 Defense-in-Depth -----------------	Multiple layers of defense
+
 Baseline	------------------------  Minimum required controls
+
 Fine-tuning ----------------------	Adjusting a control for better performance
+
 Cost-Benefit ---------------------	Comparing cost vs protection value
